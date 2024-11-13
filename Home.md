@@ -17,3 +17,4 @@ A summary of best practices:
  - To enhance page loading speed, delay the collection population until after allowing that the page has completely loaded.
  - To enhance your CollectionView performance, consider utilizing alternative solutions like the Telerik RadCollectionView and/or the ObservableRangeCollection.
  - To enhance thread management, ensure to incorporate CancellationTokens when working with threads.
+ - To avoid heavy page loading on startup, consider using load-on-demand components such as [LazyView](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/maui/views/lazyview).
